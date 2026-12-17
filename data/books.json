@@ -1,0 +1,47 @@
+[
+  {
+    "id": "5820068a-c85e-4269-b627-bb25e2261ff4",
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "isRead": true,
+    "createdAt": "2026-12-17T15:15:59.203Z",
+    "updatedAt": "2026-12-17T15:15:59.203Z"
+  },
+  {
+    "id": "ef436cf2-4fd2-47fb-a126-7aed0e2acba1",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "year": 1945,
+    "isRead": false,
+    "createdAt": "2026-12-17T15:15:59.203Z",
+    "updatedAt": "2026-12-17T15:15:59.203Z"
+  },
+  {
+    "id": "1a71824e-bf90-4054-9130-9fa4d3952bc0",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "year": 1965,
+    "isRead": false,
+    "createdAt": "2026-12-17T15:15:59.203Z",
+    "updatedAt": "2026-12-17T15:15:59.203Z"
+  },
+  {
+    "id": "78cb5802-493d-44b0-b8c3-6360c8c038e9",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": 1813,
+    "isRead": true,
+    "createdAt": "2026-12-17T15:15:59.203Z",
+    "updatedAt": "2026-12-17T15:15:59.203Z"
+  },
+  {
+    "id": "cbba1a35-4c60-4e18-bd4c-17751253ecdc",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "year": 1937,
+    "isRead": true,
+    "createdAt": "2026-12-17T15:15:59.203Z",
+    "updatedAt": "2026-12-17T15:15:59.203Z"
+  }
+]
