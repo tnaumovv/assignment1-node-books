@@ -39,7 +39,3 @@ POST and PUT require non-empty title and author strings. Optional year must be a
 ## Postman
 
 Import `postman/assignment1.postman_collection.json` and run requests in order. Create book saves the returned ID as bookId for the next four requests. Delete book removes that temporary record. The four error examples expect 400, 400, 404 and 405. The final filter returns two books from the sample data.
-
-## AI usage
-
-I used OpenAI Codex to explain the assignment, generate the Node.js implementation, prepare sample data and the Postman collection, and write the documentation.
